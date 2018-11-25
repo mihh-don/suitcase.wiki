@@ -9,7 +9,7 @@ The purpose of this experimental project is to solve a common day to day problem
 * NoSQL Datasource: ElasticSearch
 * Backend Framework: Spring Boot 2.0
 * Frontend UI Framework: Vaadin (or maybe React)
-* IDE: IntelliJ CE 2018 2.4
+* IDE: IntelliJ IDEA CE 2018 2.5
 
 Moreover, will encourage myself to follow the principles of Domain-Driven Design: Design Principles, Design Patterns, Test-Driven Development and so on.
 
