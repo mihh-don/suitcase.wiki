@@ -7,9 +7,10 @@ The purpose of this experimental project is to solve a common day to day problem
 * Project build tools: Maven, Liquibase
 * ORM: JPA, Hibernate 
 * NoSQL Datasource: ElasticSearch
-* Backend Framework: Spring Boot 2.0
+* Backend Framework: Spring Boot 2.1.0
 * Frontend UI Framework: Vaadin (or maybe React)
 * IDE: IntelliJ IDEA CE 2018 2.5
+* Testing: JUnit 4, Mockito, Postman
 
 Moreover, will encourage myself to follow the principles of Domain-Driven Design: Design Principles, Design Patterns, Test-Driven Development and so on.
 
