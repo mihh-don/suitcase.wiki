@@ -1,13 +1,15 @@
 ### Welcome to the Suitcase Wiki!
 
 The purpose of this experimental project is to solve a common day to day problem - how to pack and organize my suitcase for the upcoming trip - while using different tools and technologies:
-* Programming language: Java 8
+* Programming language: Java 8, Javascript
 * Source Code Management: Git, GitHub
-* Relational Database: Postgresql 
+* Relational Database: MySQL 8
 * Project build tools: Maven, Liquibase
 * ORM: JPA, Hibernate 
 * NoSQL Datasource: ElasticSearch
-* UI Framework: Vaadin
+* Backend Framework: Spring Boot 2.0
+* Frontend UI Framework: Vaadin (or maybe React)
+* IDE: IntelliJ CE 2018 2.4
 
 Moreover, will encourage myself to follow the principles of Domain-Driven Design: Design Principles, Design Patterns, Test-Driven Development and so on.
 
