@@ -11,7 +11,8 @@ The purpose of this experimental project is to solve a common day to day problem
 * Frontend UI Framework: Vaadin (or maybe React)
 * IDE: IntelliJ IDEA CE 2018 ~~2.5~~ 2.7
 * Testing: JUnit 4, Mockito, Postman
-* Containerization: Docker
+* Containerization: Docker Desktop 2.0
+* Other: Visual Studio 2017 CE, Python 3.7
 
 Moreover, will encourage myself to follow the principles of Domain-Driven Design: Design Principles, Design Patterns, Test-Driven Development and so on.
 
