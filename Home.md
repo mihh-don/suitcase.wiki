@@ -3,7 +3,7 @@
 The purpose of this experimental project is to solve a common day to day problem - how to pack and organize my suitcase for the upcoming trip - while using different tools and technologies:
 * Programming language: Java 8, Javascript
 * Source Code Management: Git, GitHub
-* Relational Database: MySQL 8
+* Relational Database: MySQL 8, MySQL Workbench 8.0 CE
 * Project build tools: Maven, Liquibase
 * ORM: JPA, Hibernate 
 * NoSQL Datasource: ElasticSearch
