@@ -1,5 +1,11 @@
+2018-12-06 (and previous days)
+* Self learning about Docker and MySQL
+* Starting MySQL 8 in a Docker container
+  * Creating users
+  * Connecting to MySQL Docker instance through MySQL Workbench 8.0 CE
+
 2018-11-27
-* Upgraded IntelliJ to version 2.7
+* Upgraded IntelliJ IDEA to version 2.7
 * Installed MySQL 8 with required dependencies (Visual Studio 17, Python 3.7)
   * Initial configuration
 * Installed Docker Desktop 2 for Windows
