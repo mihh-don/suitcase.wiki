@@ -1,5 +1,5 @@
 2018-12-06 (and previous days)
-* Self learning about Docker and MySQL
+* Self-learning about Docker and MySQL configuration
 * Starting MySQL 8 in a Docker container
   * Creating users
   * Connecting to MySQL Docker instance through MySQL Workbench 8.0 CE
