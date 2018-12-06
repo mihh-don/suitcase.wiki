@@ -1,6 +1,7 @@
 ### Welcome to the Suitcase Wiki!
 
 The purpose of this experimental project is to solve a common day to day problem - how to pack and organize my suitcase for the upcoming trip - while using different tools and technologies:
+* Operating System: Microsoft Windows 10 Pro x64
 * Programming language: Java 8, Javascript
 * Source Code Management: Git, GitHub
 * Relational Database: MySQL 8, MySQL Workbench 8.0 CE
