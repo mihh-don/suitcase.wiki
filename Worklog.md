@@ -5,6 +5,7 @@
   * Connecting to MySQL Docker instance through MySQL Workbench 8.0 CE
 * Upgraded IntelliJ IDEA to version 3.1
 * Configuring the mysql connector in the suitcase project
+* Created sample User CRUDRepository and Rest interface, according to the [SpringBoot tutorial](https://spring.io/guides/gs/accessing-data-mysql/)
 
 2018-11-27
 * Upgraded IntelliJ IDEA to version 2.7
