@@ -3,6 +3,8 @@
 * Starting MySQL 8 in a Docker container
   * Creating users
   * Connecting to MySQL Docker instance through MySQL Workbench 8.0 CE
+* Upgraded IntelliJ IDEA to version 3.1
+* Configuring the mysql connector in the suitcase project
 
 2018-11-27
 * Upgraded IntelliJ IDEA to version 2.7
