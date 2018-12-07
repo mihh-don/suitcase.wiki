@@ -9,6 +9,7 @@ The purpose of this experimental project is to solve a common day to day problem
 * ORM: JPA, Hibernate 
 * NoSQL Datasource: ElasticSearch
 * Backend Framework: Spring Boot 2.1.0
+* Backend Server: Apache Tomcat 9.0 (Servlet container)
 * Frontend UI Framework: Vaadin (or maybe React)
 * IDE: IntelliJ IDEA CE 2018
 * Testing: JUnit 4, Mockito, Postman
