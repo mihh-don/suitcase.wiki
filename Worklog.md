@@ -1,5 +1,6 @@
 2018-12-07
 * Creating Dockerfile and configuring pom.xml to build a docker image from the Suitcase jar
+* https://spring.io/guides/gs/spring-boot-docker/
 
 2018-12-06 (and previous days)
 * Self-learning about Docker and MySQL configuration
