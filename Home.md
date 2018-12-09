@@ -6,7 +6,7 @@ The purpose of this experimental project is to solve a common day to day problem
 * Source Code Management: Git, GitHub
 * Relational Database: MySQL 8, MySQL Workbench 8.0 CE
 * Project build tools: Maven, Liquibase
-* ORM: JPA, Hibernate 
+* ORM: JPA, Hibernate 5.3.7
 * NoSQL Datasource: ElasticSearch
 * Backend Framework: Spring Boot 2.1.0
 * Backend Server: Apache Tomcat 9.0 (Servlet container)
