@@ -1,3 +1,8 @@
+2018-12-09
+* Running the application in a Docker container and linking it to the mysql container
+  * docker run --name suitcase -p 8080:8080 --link mysql -d mihhdon/suitcase
+* Configuring pom.xml to run JUnit tests only in 'package' phase
+
 2018-12-07
 * Creating Dockerfile and configuring pom.xml to build a docker image from the suitcase jar
 * https://spring.io/guides/gs/spring-boot-docker/
