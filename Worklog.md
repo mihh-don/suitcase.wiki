@@ -1,7 +1,9 @@
 2018-12-09
 * Running the application in a Docker container and linking it to the mysql container
-  * docker run --name suitcase -p 8080:8080 --link mysql -d mihhdon/suitcase
+* Enabling debugging inside the container by exposing debug port 9009
+  * docker run --name suitcase -p 8080:8080 -p 9909:9009 --link mysql -d mihhdon/suitcase
 * Configuring pom.xml to run JUnit tests only in 'package' phase
+* Creating Suitcase project on GitHub with a Basic Kanban board
 
 2018-12-07
 * Creating Dockerfile and configuring pom.xml to build a docker image from the suitcase jar
