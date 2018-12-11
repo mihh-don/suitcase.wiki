@@ -1,3 +1,6 @@
+2018-12-11
+* Configuring Logback to log into a container internal file and into the MySQL database
+
 2018-12-09
 * Running the application in a Docker container and linking it to the mysql container
 * Enabling debugging inside the container by exposing debug port 9009
