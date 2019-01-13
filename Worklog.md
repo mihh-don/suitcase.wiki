@@ -1,3 +1,6 @@
+2019-01-13
+* Added logback-test.xml and application.properties to test folder
+
 2018-12-11
 * Configuring Logback to log into a container internal file and into the MySQL database
 
