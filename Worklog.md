@@ -1,5 +1,5 @@
 2019-02-20
-* Described Baggage Items for the domain model
+* Described Baggage Items for the domain model within https://github.com/mihh-don/suitcase/issues/5
 
 2019-02-12
 * Created project To-Do ticket describing the Suitcase domain model for the ER diagram
