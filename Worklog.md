@@ -1,3 +1,6 @@
+2019-03-04
+* Described Baggage Policies for the domain model within https://github.com/mihh-don/suitcase/issues/5
+
 2019-02-20
 * Described Baggage Items for the domain model within https://github.com/mihh-don/suitcase/issues/5
 
