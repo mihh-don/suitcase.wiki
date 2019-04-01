@@ -1,3 +1,6 @@
+2019-04-01
+* Refining Suitcase Domain model requirements
+
 2019-03-04
 * Described Baggage Policies for the domain model within https://github.com/mihh-don/suitcase/issues/5
 
