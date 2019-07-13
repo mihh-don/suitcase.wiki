@@ -1,3 +1,10 @@
+2019-07-13
+* Finishing ER diagram
+* Adapting Security layer to current implementation
+* Added new tickets for DTOs and REST interface development
+  * https://github.com/mihh-don/suitcase/issues/6
+  * https://github.com/mihh-don/suitcase/issues/7
+
 2019-04-01
 * Refining Suitcase Domain model requirements
 
