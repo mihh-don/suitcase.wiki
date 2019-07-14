@@ -1,3 +1,6 @@
+2019-07-14
+* Project restructuring
+
 2019-07-13
 * Finishing ER diagram
 * Adapting Security layer to current implementation
