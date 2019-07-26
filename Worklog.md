@@ -1,4 +1,4 @@
-2019-07-23
+2019-07-23 -> present
 * Working on https://github.com/mihh-don/suitcase/issues/7
 
 2019-07-19 -> 2019-07-20
