@@ -2,7 +2,7 @@
 
 The purpose of this experimental project is to solve a common day to day problem - how to pack and organize my suitcase for the upcoming trip - while using different tools and technologies:
 * Operating System: Microsoft Windows 10 Pro x64
-* Programming language: Java 8, Javascript
+* Programming language: Java 8/12, Javascript
 * Source Code Management: Git, GitHub
 * Relational Database: MySQL 8, MySQL Workbench 8.0 CE
 * Project build tools: Maven, Liquibase
@@ -14,7 +14,7 @@ The purpose of this experimental project is to solve a common day to day problem
 * IDE: IntelliJ IDEA CE 2019
 * Testing: JUnit 5, Mockito, Postman
 * Containerization: Docker Desktop 2.1.0
-* Text Editor: Notepad++ 7.5
+* Text Editor: Notepad++ 7.7
 * Personal notes: Microsoft OneNote
 * Other: Visual Studio 2017 CE, Python 3.7
 
