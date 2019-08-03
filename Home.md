@@ -13,7 +13,7 @@ The purpose of this experimental project is to solve a common day to day problem
 * Frontend UI Framework: Vaadin (or maybe React)
 * IDE: IntelliJ IDEA CE 2019
 * Testing: JUnit 5, Mockito, Postman
-* Containerization: Docker Desktop 2.0
+* Containerization: Docker Desktop 2.1.0
 * Text Editor: Notepad++ 7.5
 * Personal notes: Microsoft OneNote
 * Other: Visual Studio 2017 CE, Python 3.7
