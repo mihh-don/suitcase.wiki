@@ -1,4 +1,9 @@
-2019-07-23 -> present
+2019-08-04
+* Reinstalled all Windows applications and upgraded some of the tools to the newest versions
+* Added unit tests for Rest endpoints implementations
+* Working on https://github.com/mihh-don/suitcase/issues/7
+
+2019-07-23
 * Working on https://github.com/mihh-don/suitcase/issues/7
 
 2019-07-19 -> 2019-07-20
