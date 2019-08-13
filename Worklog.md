@@ -1,3 +1,8 @@
+2019-08-13
+* Finished and closed
+  * https://github.com/mihh-don/suitcase/issues/7
+  * https://github.com/mihh-don/suitcase/issues/6
+
 2019-08-03 -> 2019-08-04
 * Reinstalled all Windows applications and upgraded some of the tools to the newest versions
 * Added unit tests for Rest endpoints implementations
